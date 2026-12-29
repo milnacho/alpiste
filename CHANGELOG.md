@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- Link to the MakerWorld model in the README.
+
 ### Changed
 
 - The bird rises again at 950 ppm instead of 800 ppm.

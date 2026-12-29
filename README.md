@@ -86,7 +86,8 @@ off. Why each pin: [docs/firmware.md](docs/firmware.md#pins).
 1. **Print** the parts in [`case/build/stl/`](case/build/stl/): the disc,
    the bird (body, two wings, wing pin), the motor coupler and the button
    cap, plus either the wall plate (`wall_plate.stl`) or the desk stand
-   (`stand.stl`).
+   (`stand.stl`). A ready-to-slice Bambu Studio project is on
+   [MakerWorld](https://makerworld.com/en/models/3957946-alpiste-co2-monitor-bird-that-faints-in-stale-air).
 2. **Remove the power LED** of the Super Mini (desolder the LED or its
    resistor). It is always on and would cut battery life to about 1.5
    months.
