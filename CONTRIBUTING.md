@@ -15,7 +15,7 @@ one.
 2. Clone the repository, build the firmware and run the tests:
 
    ```sh
-   git clone https://github.com/igmilano/alpiste.git
+   git clone https://github.com/milnacho/alpiste.git
    cd alpiste/firmware
    pio run -e esp32c3
    pio test -e native

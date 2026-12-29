@@ -3,7 +3,7 @@
 A friendly little air quality monitor for your wall. A bird that stands up
 while the air is fresh and drops when the room needs opening a window.
 
-[![firmware](https://github.com/igmilano/alpiste/actions/workflows/firmware.yml/badge.svg)](https://github.com/igmilano/alpiste/actions/workflows/firmware.yml)
+[![firmware](https://github.com/milnacho/alpiste/actions/workflows/firmware.yml/badge.svg)](https://github.com/milnacho/alpiste/actions/workflows/firmware.yml)
 [![Firmware: MIT](docs/img/badge_firmware_mit.svg)](LICENSE)
 [![Case: CC BY-SA 4.0](docs/img/badge_case_cc_by_sa.svg)](case/LICENSE)
 
